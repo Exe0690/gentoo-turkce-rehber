@@ -6,7 +6,7 @@ Bu proje Gentoo Handbook'un tam çevirisi değildir. Her konu ayrı bir Markdown
 
 ## Konular
 
-- [OpenRC temel kullanımı](konular/openrc-temel-kullanim.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
+- [OpenRC temel kullanımı](openrc-temel-kullanım.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
 
 ## Durum
 
