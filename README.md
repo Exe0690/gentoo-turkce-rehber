@@ -6,11 +6,12 @@ Bu proje Gentoo Handbook'un tam çevirisi değildir. Her konu ayrı bir Markdown
 
 ## Konular
 
-- [OpenRC temel kullanımı](openrc-temel-kullanım.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
+- [OpenRC temel kullanımı](openrc-temel-kullanim.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
+- [Portage temel kullanımı](portage-paket-arama.md): paket arama, kurulum planını görme, paket kurma ve kaldırma.
 
 ## Durum
 
-OpenRC konusu taslaktır. T1–T15 komutları ve deneme betiği kullanıcının Gentoo sisteminde çalıştırıldı. Deneme betiği durduruldu ve açılış runlevel'ından kaldırıldı. Başka sistemlerde çıktı ve sürüm farklılıkları olabilir.
+OpenRC komutları kullanıcının Gentoo sisteminde denendi. Portage T1–T8 testleri tamamlandı; `app-misc/hello-2.12.3` kuruldu, doğrulandı, kaldırıldı ve son aramada kurulu olmadığı görüldü. Komutların sonuçları Gentoo/Portage sürümlerine göre değişebilir.
 
 Bu proje Gentoo'nun resmî projesi değildir. Resmî Gentoo adı ve logosu proje sahipliğini veya onayını ima edecek şekilde kullanılmamalıdır.
 
