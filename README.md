@@ -6,7 +6,7 @@ Bu proje Gentoo Handbook'un tam çevirisi değildir. Her konu ayrı bir Markdown
 
 ## Konular
 
-- [OpenRC temel kullanımı](openrc-temel-kullanim.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
+- [OpenRC temel kullanımı](openrc-temel-kullanım.md): servis durumunu görme, başlatma ve durdurma; açılışta çalıştırma; basit bir OpenRC servis betiği.
 - [Portage temel kullanımı](portage-paket-arama.md): paket arama, kurulum planını görme, paket kurma ve kaldırma.
 
 ## Durum
